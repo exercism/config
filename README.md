@@ -99,6 +99,15 @@ This gem allows you to trivially retrieve that data.
 
 When running on AWS, simply ensure the machine has read-access to the relevant table (currently hardcoded to `config`).
 
+## Releasing
+
+To release a new version of the gem:
+
+1. Change the version in `lib/exercism_config/version.rb` and merge the change to `main`.
+2. Push a tag for that version, such as `git tag v1.2.3 && git push origin v1.2.3`.
+
+Pushing the tag starts the Publish workflow. It checks that the tag matches the version, then publishes the gem to RubyGems with trusted publishing.
+
 ## Local AWS
 
 This requires a local version of AWS to work.
