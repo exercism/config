@@ -63,6 +63,10 @@ opensearch_host: https://localhost:9200
 aws_attachments_bucket:
 aws_attachments_region:
 
+# Jev (text classification API)
+jev_api_url: https://api.typesafe.ai/v1/systemone
+jev_model: jev-latest
+
 # PayPal
 paypal_api_url: https://api-m.sandbox.paypal.com
 paypal_url: https://www.sandbox.paypal.com

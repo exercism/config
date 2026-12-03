@@ -26,6 +26,8 @@ Exercism.config.language_server_url
 Exercism.config.opensearch_host
 Exercism.config.paypal_api_url
 Exercism.config.assistant_chat_url
+Exercism.config.jev_api_url
+Exercism.config.jev_model
 
 # Secrets
 Exercism.secrets.github_access_token
@@ -66,6 +68,7 @@ Exercism.secrets.assistant_chat_jwt_secret
 Exercism.secrets.assistant_chat_hmac_secret
 Exercism.secrets.openai_api_key
 Exercism.secrets.openai_tags_model
+Exercism.secrets.jev_api_key
 
 Exercism.secrets.transactional_smtp_username
 Exercism.secrets.transactional_smtp_password
