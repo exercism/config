@@ -1,0 +1,16 @@
+name: Publish
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    uses: exercism/github-actions/.github/workflows/gem-publish.yml@main
+    with:
+      # The tests need LocalStack and Redis, which the Tests workflow runs on every merge to main.
+      test_command: ""
