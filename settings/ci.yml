@@ -27,6 +27,13 @@ tooling_orchestrator_url: http://127.0.0.1:3021
 mysql_master_endpoint: 127.0.0.1
 mysql_port: <%= ENV["MYSQL_PORT"] %>
 
+# Database
+database_adapter: postgresql
+
+# Postgres
+postgres_master_endpoint: 127.0.0.1
+postgres_port: 5432
+
 # S3 Config
 aws_submissions_bucket: exercism-v3-submissions
 aws_tooling_jobs_bucket: exercism-v3-tooling-jobs
