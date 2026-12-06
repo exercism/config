@@ -23,13 +23,6 @@ language_server_url: ws://127.0.0.1:3023
 spi_url: http://127.0.0.1:3020
 tooling_orchestrator_url: http://127.0.0.1:3021
 
-# MySQL
-mysql_master_endpoint: 127.0.0.1
-mysql_port: <%= ENV["MYSQL_PORT"] %>
-
-# Database
-database_adapter: postgresql
-
 # Postgres
 postgres_master_endpoint: 127.0.0.1
 postgres_port: 5432
@@ -60,9 +53,6 @@ efs_cache_mount_point: "/tmp/exercism/efs/cache"
 # GitHub Config
 github_organization: fake-exercism
 github_bot_username: exercism-bot
-
-# OpenSearch
-opensearch_host: https://127.0.0.1:9200
 
 # Extra things not used in development, but here
 # so that this file can provide a reference

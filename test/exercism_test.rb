@@ -39,14 +39,6 @@ class ExercismTest < Minitest::Test
     assert octokit_graphql_client.auto_paginate
   end
 
-  def test_opensearch_client
-    Exercism.stubs(env: ExercismConfig::Environment.new(:test))
-
-    opensearch_client = Exercism.opensearch_client
-    options = opensearch_client.instance_variable_get(:@transport).instance_variable_get(:@options)
-    refute options[:transport_options][:ssl][:verify]
-  end
-
   def test_discourse_client
     Exercism.stubs(env: ExercismConfig::Environment.new(:test))
 

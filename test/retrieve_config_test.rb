@@ -32,10 +32,9 @@ class RetrieveTest < Minitest::Test
     Exercism.stubs(env: ExercismConfig::Environment.new(:development))
     config = ExercismConfig::RetrieveConfig.()
     assert_includes %w[
-      mysql
       localhost
       127.0.0.1
-    ], config.mysql_master_endpoint
+    ], config.postgres_master_endpoint
   end
 
   # This can depend on the situation that the test is
@@ -44,10 +43,9 @@ class RetrieveTest < Minitest::Test
     Exercism.stubs(env: ExercismConfig::Environment.new(:test))
     config = ExercismConfig::RetrieveConfig.()
     assert_includes %w[
-      mysql
       localhost
       127.0.0.1
-    ], config.mysql_master_endpoint
+    ], config.postgres_master_endpoint
   end
 
   def client

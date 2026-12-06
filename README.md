@@ -18,12 +18,9 @@ Exercism.config.aws_submissions_bucket
 Exercism.config.aws_tooling_jobs_bucket
 Exercism.config.dynamodb_tooling_jobs_table
 Exercism.config.dynamodb_tooling_language_groups_table
-Exercism.config.mysql_master_endpoint
-Exercism.config.mysql_port
 Exercism.config.spi_url
 Exercism.config.tooling_orchestrator_url
 Exercism.config.language_server_url
-Exercism.config.opensearch_host
 Exercism.config.paypal_api_url
 Exercism.config.assistant_chat_url
 Exercism.config.jev_api_url
@@ -87,7 +84,6 @@ Exercism.dynamodb_client
 Exercism.s3_client
 Exercism.ecr_client
 Exercism.octokit_client
-Exercism.opensearch_client
 Exercism.discourse_client
 Exercism.openai_client
 ```

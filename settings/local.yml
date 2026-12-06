@@ -24,13 +24,6 @@ tooling_orchestrator_url: http://local.exercism.io:3021
 language_server_url: ws://local.exercism.io:3023
 image_generator: http://local.exercism.io:3024
 
-# MySQL
-mysql_master_endpoint: localhost
-mysql_port: null
-
-# Database
-database_adapter: mysql
-
 # Postgres
 postgres_master_endpoint: localhost
 postgres_port: 5432
@@ -61,9 +54,6 @@ efs_cache_mount_point: "/opt/exercism/efs/cache"
 # GitHub Config
 github_organization: fake-exercism
 github_bot_username: exercism-bot
-
-# OpenSearch
-opensearch_host: https://localhost:9200
 
 # Extra things not used in development, but here
 # so that this file can provide a reference
