@@ -99,23 +99,6 @@ module Exercism
     end
   end
 
-  def self.opensearch_client
-    require 'opensearch'
-
-    # For now, we're using the ElasticSearch client, but this needs to be
-    # changed to the OpenSearch client once it becomes available
-    OpenSearch::Client.new(
-      host: ENV.fetch("OPENSEARCH_HOST", config.opensearch_host),
-      user: ENV.fetch("OPENSEARCH_USER", Exercism.env.production? ? nil : "admin"),
-      password: ENV.fetch("OPENSEARCH_PASSWORD", Exercism.env.production? ? nil : "admin"),
-      transport_options: {
-        ssl: {
-          verify: Exercism.env.production?
-        }
-      }
-    )
-  end
-
   def self.discourse_client
     require 'discourse_api'
 
